@@ -1,0 +1,2 @@
+project_name = "example-project"
+environment  = "dev"
